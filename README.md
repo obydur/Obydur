@@ -95,18 +95,24 @@ I have professional experience in web development and enjoy building websites an
 
 
 ---
+## 🎓 Training & Professional Development
 
-## 🏆 Certifications
+### Vector Summer School – AUTOSAR Classic
 
-**Vector Certified Embedded Associate – Classic AUTOSAR**
+Participated in the Vector Summer School AUTOSAR training program, where I learned the fundamentals of AUTOSAR Classic architecture and automotive embedded software development.
 
-Certification topics:
-- AUTOSAR Classic Fundamentals
-- MICROSAR SIP and Tooling
-- Operating System and Software Components
+**Topics Covered:**
+- AUTOSAR Classic Architecture and Fundamentals
+- Software Components (SWCs)
+- Basic understanding of MICROSAR SIP and Tooling
+- AUTOSAR Operating System (OS)
 - Input/Output Management
 - Communication and Mode Management
-- Memory and Diagnostics
+- Memory Services and Diagnostics
+
+**Focus:** Understanding AUTOSAR concepts, ECU software architecture, and automotive embedded systems.
+
+*Note: This section describes training and learning experience, not a professional certification.*
 
 ---
 
