@@ -48,6 +48,23 @@ Bangladesh University, Bangladesh
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
+
+Data Analytics & Business Intelligence
+
+Microsoft Power BI
+
+DAX (Data Analysis Expressions)
+
+Microsoft Excel
+
+Data Visualization
+
+KPI Development
+
+Sales Data Analysis
+
+SQL and MySQL
+
 ### Web Development
 - HTML5, CSS3, JavaScript
 - PHP, Laravel
@@ -76,6 +93,27 @@ Bangladesh University, Bangladesh
 - Gained practical experience in automotive embedded software.
 - Worked with AUTOSAR architecture and Vector development tools.
 - Explored automotive communication and embedded system concepts.
+
+## 📊 Power BI & Data Analytics Projects
+
+### 1. Sales Performance Dashboard – Power BI
+
+Developed an interactive sales analytics dashboard using Microsoft Power BI and DAX.
+
+**Key Features:**
+- Total Sales, Orders and Average Sales KPIs
+- Sales Achievement and Remaining Target
+- Sales Analysis by Product Category and City
+- Top 5 Best-Selling Products
+- Monthly Sales Trends
+- Customer Sales Analysis
+- Interactive Date and City Slicers
+
+**Tools:** Power BI Desktop, DAX, Microsoft Excel
+
+**Project Repository:** [PowerBI-Sales-Analytics-Project](https://github.com/obydur/PowerBI-Sales-Analytics-Project)
+
+**Note:** Created using fictional practice data for learning purposes.
 
 ---
 
