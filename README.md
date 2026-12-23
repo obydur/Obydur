@@ -49,21 +49,14 @@ Bangladesh University, Bangladesh
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 
-Data Analytics & Business Intelligence
-
-Microsoft Power BI
-
-DAX (Data Analysis Expressions)
-
-Microsoft Excel
-
-Data Visualization
-
-KPI Development
-
-Sales Data Analysis
-
-SQL and MySQL
+### Data Analytics & Business Intelligence
+- Microsoft Power BI
+- DAX (Data Analysis Expressions)
+- Microsoft Excel
+- Data Visualization
+- KPI Development
+- Sales Data Analysis
+- SQL and MySQL
 
 ### Web Development
 - HTML5, CSS3, JavaScript
@@ -96,7 +89,7 @@ SQL and MySQL
 
 ## 📊 Power BI & Data Analytics Projects
 
-### 1. Sales Performance Dashboard – Power BI
+### Sales Performance Dashboard – Power BI
 
 Developed an interactive sales analytics dashboard using Microsoft Power BI and DAX.
 
